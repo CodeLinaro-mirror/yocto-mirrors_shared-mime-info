@@ -10950,6 +10950,37 @@ command to generate the output files.
     <glob pattern="*.wad" weight="80"/>
   </mime-type>
 
+  <mime-type type="application/x-settlers-hok-game-archive">
+    <comment>The Settlers: Heritage of Kings game archive</comment>
+    <generic-icon name="package-x-generic"/>
+    <magic>
+      <match type="string" value="BAF\x02" offset="0"/>
+    </magic>
+  </mime-type>
+
+  <mime-type type="application/x-settlers-hok-map">
+    <comment>The Settlers: Heritage of Kings map</comment>
+    <sub-class-of type="application/x-settlers-hok-game-archive"/>
+    <generic-icon name="package-x-generic"/>
+    <glob pattern="*.s5x"/>
+  </mime-type>
+
+  <mime-type type="application/x-settlers-roae-game-archive">
+    <comment>The Settlers: Rise of an Empire game archive</comment>
+    <generic-icon name="package-x-generic"/>
+    <magic>
+      <match type="string" value="BAF\x04" offset="0"/>
+    </magic>
+  </mime-type>
+
+  <mime-type type="application/x-settlers-roae-map">
+    <comment>The Settlers: Rise of an Empire map</comment>
+    <sub-class-of type="application/x-settlers-roae-game-archive"/>
+    <generic-icon name="package-x-generic"/>
+    <glob pattern="*.s6map"/>
+    <glob pattern="*.s6xmap"/>
+  </mime-type>
+
   <mime-type type="application/x-amiga-disk-format">
     <comment>Amiga disk image</comment>
     <generic-icon name="media-floppy"/>
