@@ -54,6 +54,10 @@ balloon.jp2 image/jp2
 balloon.jpf image/jpx
 balloon.jpm image/jpm
 balloon.mj2 video/mj2
+# High-Throughput JPEG 2000 (see ../fixture-generation/jpeg-ht.md)
+registered-header.jph image/jph
+registered-not-jph.bin application/octet-stream
+
 # JPEG-XR
 blue.wdp image/jxr
 # From https://bugzilla.freedesktop.org/show_bug.cgi?id=55339

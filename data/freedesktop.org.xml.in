@@ -7321,6 +7321,15 @@ command to generate the output files.
     <glob pattern="*.jp2"/>
     <glob pattern="*.jpg2"/>
   </mime-type>
+  <mime-type type="image/jph">
+    <comment>High-Throughput JPEG 2000 image</comment>
+    <magic>
+      <match type="string" value="\x00\x00\x00\x0cjP  \x0d\x0a\x87\x0a" offset="0">
+        <match type="string" value="ftypjph " offset="16"/>
+      </match>
+    </magic>
+    <glob pattern="*.jph"/>
+  </mime-type>
   <mime-type type="image/jpx">
     <comment>JPEG-2000 JPX image</comment>
     <acronym>JPX</acronym>
