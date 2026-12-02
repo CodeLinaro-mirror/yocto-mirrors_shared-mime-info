@@ -7311,6 +7311,19 @@ command to generate the output files.
     <glob pattern="*.jpc"/>
     <alias type="image/x-jp2-codestream"/>
   </mime-type>
+  <mime-type type="image/jphc">
+    <comment>High-Throughput JPEG 2000 codestream</comment>
+    <sub-class-of type="image/j2c"/>
+    <magic priority="60">
+      <match type="big32" value="0xff4fff51" offset="0">
+        <match type="big16" value="0x4000" mask="0x4000" offset="6">
+          <!-- Look for the CAP marker near the end of SIZ, with Pcap15 set. -->
+          <match type="string" value="\xff\x50\x00\x00\x00\x02\x00\x00" mask="0xffff000000020000" offset="45:248"/>
+        </match>
+      </match>
+    </magic>
+    <glob pattern="*.jhc"/>
+  </mime-type>
   <mime-type type="image/jp2">
     <comment>JPEG-2000 JP2 image</comment>
     <acronym>JP2</acronym>
