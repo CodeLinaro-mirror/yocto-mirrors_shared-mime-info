@@ -209,11 +209,12 @@ test.astc image/astc
 test.nrw image/x-nikon-nrw ox
 test-with-container.jxl image/jxl
 test-without-container.jxl image/jxl
-# JPEG XS
-# Synthetic signature/ftyp boxes only, not a decodable image.
-# The negative fixture changes the final signature byte.
+# Synthetic JPEG XS headers, see ../fixture-generation/jpeg-xs.md
 registered-header.jxs image/jxs
 registered-not-jxs.bin application/octet-stream
+registered-codestream.jxsc image/jxsc
+registered-codestream.jxs image/jxsc x
+registered-not-jxsc.bin application/octet-stream
 
 # Copied from https://commons.wikimedia.org/wiki/File:Animated_PNG_example_bouncing_beach_ball.png
 Animated_PNG_example_bouncing_beach_ball.png image/apng x
