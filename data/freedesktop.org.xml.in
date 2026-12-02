@@ -7287,6 +7287,9 @@ command to generate the output files.
     <alias type="image/x.jls"/>
     <magic priority="60">
       <match type="string" value="\xff\xd8\xff\xf7" offset="0"/>
+      <match type="string" value="\xff\xd8\xff\xe8\x00\x20SPIFF\x00" offset="0">
+        <match type="byte" value="6" offset="26"/>
+      </match>
     </magic>
     <glob pattern="*.jls"/>
   </mime-type>

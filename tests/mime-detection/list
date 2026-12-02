@@ -45,8 +45,10 @@ img_5304.jpg image/jpeg
 # https://github.com/DeaDBeeF-Player/deadbeef/issues/2667
 # convert -extent 1x1 cover.jpg jpg:- | exiftool "-PhotoshopThumbnail<=" - >test-with-plist-xml.jpg
 test-with-plist-xml.jpg image/jpeg
-# JPEG-LS (see ../fixture-generation/jpeg-ls.md)
+# Generated with FFmpeg and Pillow, see ../fixture-generation/jpeg-ls.md
 registered-pixel.jls image/jls
+registered-spiff-jpeg.jpg image/jpeg
+registered-spiff-jls.bin image/jls x
 
 # From https://github.com/bitsgalore/jp2kMagic
 balloon.j2c image/j2c
