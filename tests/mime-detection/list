@@ -1312,6 +1312,20 @@ sosi.sos text/vnd.sosi
 sosi-no-extension text/vnd.sosi x
 sosi-comment.sos text/vnd.sosi
 sosi-not-map text/plain x
+# Original GDAL test grids and derived fixtures, see ../fixture-generation/ntv2.md
+ntv2-le.gsb application/x-ntv2 x
+ntv2-be.gsb application/x-ntv2 x
+ntv2-legacy-unpadded application/x-ntv2 x
+ntv2-extended-le.gvb application/x-ntv2 x
+ntv2-extended-be.gvb application/x-ntv2 x
+ntv2-extended-map-cookie.gvb application/x-ntv2 x
+ntv2-header-only application/octet-stream
+ntv2-short-sub-name application/octet-stream
+ntv2-invalid-overview-count application/octet-stream
+ntv2-invalid-subgrid-count application/octet-stream
+ntv2-mixed-endian.gvb application/octet-stream
+ntv2-not-grid.gsb application/xml x
+ntv2-not-grid.gvb text/plain x
 # Hand-written OSM XML snapshots, history and negative examples
 openstreetmap.osm application/vnd.openstreetmap.data+xml
 openstreetmap.osm.xml application/vnd.openstreetmap.data+xml

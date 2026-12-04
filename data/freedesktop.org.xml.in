@@ -10330,6 +10330,51 @@ command to generate the output files.
       <match type="string" value="\262\127\207\002" offset="256"/>
     </magic>
   </mime-type>
+  <mime-type type="application/x-ntv2">
+    <comment>NTv2 datum shift grid</comment>
+    <magic priority="51">
+      <match type="string" value="NUM_OREC" offset="0">
+        <!-- Legacy layout with unpadded integer records. -->
+        <match type="string" value="NUM_SREC" offset="12">
+          <match type="string" value="NUM_FILE" offset="24">
+            <match type="string" value="SUB_NAME" offset="164">
+              <match type="little32" value="11" offset="8">
+                <match type="little32" value="11" offset="20"/>
+              </match>
+              <match type="big32" value="11" offset="8">
+                <match type="big32" value="11" offset="20"/>
+              </match>
+            </match>
+          </match>
+        </match>
+        <match type="string" value="NUM_SREC" offset="16">
+          <match type="string" value="NUM_FILE" offset="32">
+            <match type="string" value="SUB_NAME" offset="176">
+              <match type="little32" value="11" offset="8">
+                <match type="little32" value="11" offset="24"/>
+              </match>
+              <match type="big32" value="11" offset="8">
+                <match type="big32" value="11" offset="24"/>
+              </match>
+            </match>
+          </match>
+        </match>
+        <!-- Extended layout with 24-byte records (as read by GDAL). -->
+        <match type="string" value="NUM_SREC" offset="24">
+          <match type="string" value="NUM_FILE" offset="48">
+            <match type="string" value="SUB_NAME" offset="264">
+              <match type="little32" value="11" offset="8">
+                <match type="little32" value="11" offset="32"/>
+              </match>
+              <match type="big32" value="11" offset="8">
+                <match type="big32" value="11" offset="32"/>
+              </match>
+            </match>
+          </match>
+        </match>
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/vnd.google-earth.kml+xml">
     <comment>KML geographic data</comment>
     <acronym>KML</acronym>
