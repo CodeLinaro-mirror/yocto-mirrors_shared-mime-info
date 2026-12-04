@@ -1339,6 +1339,24 @@ Makefile.gnu text/x-makefile ox
 Makefile-gnu-shebang-noext text/x-makefile x
 Dockerfile text/x-dockerfile
 test.Dockerfile text/x-dockerfile
+# Synthetic ignore fixtures and controls; see https://docs.docker.com/build/concepts/context/#dockerignore-files
+Dockerfile.dev text/x-dockerfile ox
+Dockerfile.dev text/plain xox
+.dockerignore text/x-dockerignore ox
+.dockerignore text/plain xox
+Dockerfile.dockerignore text/x-dockerignore ox
+Dockerfile.dockerignore text/plain xox
+build.Dockerfile.dockerignore text/x-dockerignore ox
+build.Dockerfile.dockerignore text/plain xox
+Dockerfile.dev.dockerignore text/x-dockerignore ox
+Dockerfile.dev.dockerignore text/plain xox
+Dockerfile..dockerignore text/x-dockerignore ox
+Dockerfile..dockerignore text/plain xox
+notes.dockerignore text/x-dockerignore ox
+notes.dockerignore text/plain xox
+release.DOCKERIGNORE text/x-dockerignore ox
+release.DOCKERIGNORE text/plain xox
+.ignore text/plain x
 # Generated with Python, see ../fixture-generation/pmtiles.md
 pmtiles.pmtiles application/vnd.pmtiles
 pmtiles-no-extension application/vnd.pmtiles x

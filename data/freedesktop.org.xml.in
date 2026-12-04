@@ -9062,6 +9062,12 @@ command to generate the output files.
       <match type="string" value="# syntax=docker/dockerfile:" offset="0"/>
     </magic>
   </mime-type>
+  <mime-type type="text/x-dockerignore">
+    <comment>Docker build context ignore patterns</comment>
+    <!-- Qt <= 6.12.1 needs a literal glob for the dotfile (QTBUG-94999). -->
+    <glob pattern=".dockerignore"/>
+    <glob pattern="*.dockerignore"/>
+  </mime-type>
   <mime-type type="text/x-asm">
     <comment>Assembly code</comment>
     <magic>
