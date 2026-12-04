@@ -1622,6 +1622,10 @@ common-lisp.ros text/x-common-lisp oxo
 # Source version control / SCM / Source Control Management
 git-bundle-v2.bundle application/x-git-bundle
 git-bundle-v3.bundle application/x-git-bundle
+# Synthetic Git fixtures; see https://git-scm.com/docs/gitignore and https://git-scm.com/docs/gitattributes
+.gitignore application/x-gitignore ox
+# Also used by Git to protect literal fixture bytes in this directory.
+.gitattributes application/x-gitattributes ox
 
 # systemd units
 systemd.automount text/x-systemd-unit
