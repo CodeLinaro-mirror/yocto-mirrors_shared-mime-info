@@ -3796,6 +3796,11 @@ command to generate the output files.
     </magic>
     <glob pattern="*.ttx"/>
   </mime-type>
+  <mime-type type="font/x-fontobene">
+    <comment>FontoBene stroke font</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.bene"/>
+  </mime-type>
   <mime-type type="application/x-font-vfont">
     <comment>V font</comment>
     <generic-icon name="font-x-generic"/>

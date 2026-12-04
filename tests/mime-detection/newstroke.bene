@@ -1,0 +1,28 @@
+# This font was automatically converted from NewStroke to FontoBene.
+# - NewStroke project:         http://vovanium.ru/sledy/newstroke/en
+# - FontoBene specifications:  https://github.com/fontobene/fontobene
+# - Converter script:          https://github.com/fontobene/fontobene-converters
+#
+# As the NewStroke font is released under the CC0-1.0 license,
+# the converted FontoBene font is released under the same license.
+# Licence text: http://creativecommons.org/publicdomain/zero/1.0/
+
+[format]
+format = FontoBene
+format_version = 1.0
+
+[font]
+name = NewStroke Bene
+id = newstroke
+version = 1.1
+author = NewStroke Developers
+author = FontoBene Developers
+license = CC0-1.0
+letter_spacing = 1.8
+line_spacing = 16
+
+---
+
+[0041] A
+.86,2.57;5.14,2.57
+0,0;3,9;6,0

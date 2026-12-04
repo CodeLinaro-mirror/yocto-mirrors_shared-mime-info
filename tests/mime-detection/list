@@ -1564,6 +1564,10 @@ LiberationSans-Regular.woff font/woff
 LiberationSans-Regular.afm application/x-font-afm
 test.pfr application/font-tdpfr
 test2.pcf application/x-font-pcf
+# FontoBene fixtures: ../fixture-generation/fontobene.md
+newstroke.bene font/x-fontobene ox
+fontobene-misplaced-section.ini text/plain x
+fontobene-lookalike.txt text/plain
 nrl.trig application/trig oxo
 # Copied from http://git.savannah.gnu.org/cgit/gnash.git/plain/testsuite/samples/subshapes.swf
 subshapes.swf application/vnd.adobe.flash.movie
