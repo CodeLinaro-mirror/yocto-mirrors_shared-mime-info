@@ -1380,6 +1380,12 @@ LICENCE text/x-copying ox
 text.ps application/postscript
 text.ps.gz application/x-gzpostscript ox
 text1.PS.gz application/x-gzpostscript oxo
+# BitBake (fixture provenance: ../fixture-generation/bitbake.md)
+packagegroup-meta-oe.bbappend text/x-bitbake ox
+example.bbclass text/x-bitbake ox
+example.inc text/plain x
+babashka-script.bb text/plain x
+blitz-basic.bb text/plain x
 test.cmake text/x-cmake ox
 meson.build text/x-meson ox
 meson_options.txt text/x-meson ox

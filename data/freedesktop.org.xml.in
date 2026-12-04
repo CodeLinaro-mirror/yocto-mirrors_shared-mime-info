@@ -8853,6 +8853,11 @@ command to generate the output files.
     <sub-class-of type="text/x-c++hdr"/>
     <glob pattern="*.h"/>
   </mime-type>
+  <mime-type type="text/x-bitbake">
+    <comment>BitBake build metadata</comment>
+    <glob pattern="*.bbappend"/>
+    <glob pattern="*.bbclass"/>
+  </mime-type>
   <mime-type type="text/x-cmake">
     <comment>CMake source code</comment>
     <glob pattern="*.cmake"/>
