@@ -1280,6 +1280,22 @@ flatgeobuf-no-extension application/vnd.fgb x
 flatgeobuf-invalid-header application/octet-stream
 flatgeobuf-wrong-offset application/octet-stream
 flatgeobuf-wrong-version application/octet-stream
+# Generated with GDAL, see ../fixture-generation/surfer-grid.md
+surfer-ascii application/x-surfer-grid x
+surfer-ascii-crlf.grd application/x-surfer-grid x
+surfer-ascii-cr.grd application/x-surfer-grid x
+surfer-binary.grd application/x-surfer-grid x
+surfer7.grd application/x-surfer-grid x
+surfer7-version2.grd application/x-surfer-grid x
+surfer7-extra-section.grd application/x-surfer-grid x
+surfer-not-ascii.grd text/plain x
+surfer-not-binary.grd text/plain x
+surfer-not-v7.grd text/plain x
+surfer-binary-header-only.grd application/octet-stream
+surfer-binary-negative-width.grd application/octet-stream
+surfer7-bad-size.grd application/octet-stream
+surfer7-bad-version.grd application/octet-stream
+arcinfo-ascii.grd text/plain x
 # Hand-written GDAL raster and OGR vector VRT examples
 gdal-raster.vrt application/x-gdal-vrt+xml
 ogr-vector.vrt application/x-ogr-vrt+xml x

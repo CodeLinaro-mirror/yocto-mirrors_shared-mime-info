@@ -10246,6 +10246,34 @@ command to generate the output files.
       </match>
     </magic>
   </mime-type>
+  <mime-type type="application/x-surfer-grid">
+    <comment>Surfer grid</comment>
+    <magic>
+      <!-- DSAA starts with a line break and a decimal grid dimension. -->
+      <match type="string" value="DSAA" offset="0">
+        <match type="string" value="\n0" mask="0xfff8" offset="4"/>
+        <match type="string" value="\n8" mask="0xfffe" offset="4"/>
+        <match type="string" value="\r\n0" mask="0xfffff8" offset="4"/>
+        <match type="string" value="\r\n8" mask="0xfffffe" offset="4"/>
+        <match type="string" value="\r0" mask="0xfff8" offset="4"/>
+        <match type="string" value="\r8" mask="0xfffe" offset="4"/>
+      </match>
+      <!-- DSBB stores two signed 16-bit dimensions and a 56-byte header. -->
+      <match type="string" value="DSBB" offset="0">
+        <match type="little32" value="0" mask="0x80008000" offset="4">
+          <!-- The first 32-bit sample must be present. -->
+          <match type="byte" value="0" mask="0x00" offset="59"/>
+        </match>
+      </match>
+      <!-- DSRB starts with a version section; GRID need not follow it immediately. -->
+      <match type="string" value="DSRB\004\000\000\000" offset="0">
+        <match type="byte" value="0" mask="0x00" offset="107">
+          <match type="little32" value="1" offset="8"/>
+          <match type="little32" value="2" offset="8"/>
+        </match>
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-gdal-vrt+xml">
     <comment>GDAL virtual raster</comment>
     <sub-class-of type="application/xml"/>
