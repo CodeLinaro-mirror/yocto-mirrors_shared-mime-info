@@ -9539,6 +9539,13 @@ command to generate the output files.
     </magic>
     <glob pattern="*.mo"/>
   </mime-type>
+  <mime-type type="text/x-protobuf-text">
+    <comment>Protocol Buffers Text Format message</comment>
+    <glob pattern="*.txtpb"/>
+    <glob pattern="*.textproto"/>
+    <glob pattern="*.pbtxt"/>
+    <glob pattern="*.textpb"/>
+  </mime-type>
   <mime-type type="text/x-pascal">
     <comment>Pascal source code</comment>
     <glob pattern="*.p"/>
