@@ -1,10 +1,10 @@
 # JPEG XS detection fixtures
 
-These are synthetic headers, not decodable images. The box-based image and
-raw codestream have distinct signatures. The same codestream header has two
-names to check both the registered `.jxsc` suffix and the `.jxs` suffix used
-by FFmpeg for raw streams. The negative fixtures each change one signature
-byte.
+The JPEG XS fixtures below are synthetic headers, not decodable images. The
+box-based image and raw codestream have distinct signatures. The same
+codestream header has two names to check both the registered `.jxsc` suffix
+and the `.jxs` suffix used by FFmpeg for raw streams. The negative headers
+each change one signature byte.
 
 ```sh
 python3 - <<'PY'
@@ -26,6 +26,19 @@ PY
 - [IANA: image/jxs](https://www.iana.org/assignments/media-types/image/jxs)
 - [IANA: image/jxsc](https://www.iana.org/assignments/media-types/image/jxsc)
 - [FFmpeg image extensions](https://github.com/FFmpeg/FFmpeg/blob/master/libavformat/img2.c)
+
+Both JPEG XS representations can use `.jxs`. Leaving that suffix unmapped
+lets content identify both and prevents unrelated files from being classified
+as JPEG XS. The suffix alone does not identify either type; `.jxsc` still
+identifies the raw codestream by name.
+
+To reproduce the same-suffix controls in a scratch directory, set
+`MIME_DETECTION_DIR` to the absolute path to `tests/mime-detection`:
+
+```sh
+cp "$MIME_DETECTION_DIR/test.jpg" ordinary-jpeg.jxs
+printf 'Hello world!\n' > ordinary-text.jxs
+```
 
 The HEIF fixtures are synthetic file-type boxes with the JPEG XS major
 brands registered by MP4RA. The negative uses the generic `mif1` brand.
