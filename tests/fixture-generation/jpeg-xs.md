@@ -26,3 +26,25 @@ PY
 - [IANA: image/jxs](https://www.iana.org/assignments/media-types/image/jxs)
 - [IANA: image/jxsc](https://www.iana.org/assignments/media-types/image/jxsc)
 - [FFmpeg image extensions](https://github.com/FFmpeg/FFmpeg/blob/master/libavformat/img2.c)
+
+The HEIF fixtures are synthetic file-type boxes with the JPEG XS major
+brands registered by MP4RA. The negative uses the generic `mif1` brand.
+These fixtures have no image data.
+
+```sh
+python3 - <<'PY'
+from pathlib import Path
+from struct import pack
+
+for filename, brand, base_brand in (
+    ('registered-header.jxsi', b'jxsi', b'mif1'),
+    ('registered-header.jxss', b'jxss', b'msf1'),
+    ('registered-not-jxs-heif.bin', b'mif1', b'mif1'),
+):
+    Path(filename).write_bytes(pack('>I4s4sI4s4s', 24, b'ftyp', brand, 0, brand, base_brand))
+PY
+```
+
+- [IANA: image/jxsi](https://www.iana.org/assignments/media-types/image/jxsi)
+- [IANA: image/jxss](https://www.iana.org/assignments/media-types/image/jxss)
+- [MP4 Registration Authority: brands](https://mp4ra.org/registered-types/brands)

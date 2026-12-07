@@ -7264,6 +7264,22 @@ command to generate the output files.
     </magic>
     <glob pattern="*.avci"/>
   </mime-type>
+  <mime-type type="image/jxsi">
+    <comment>JPEG XS image encapsulated in HEIF</comment>
+    <sub-class-of type="image/heif"/>
+    <magic>
+      <match type="string" value="ftypjxsi" offset="4"/>
+    </magic>
+    <glob pattern="*.jxsi"/>
+  </mime-type>
+  <mime-type type="image/jxss">
+    <comment>JPEG XS image sequence encapsulated in HEIF</comment>
+    <sub-class-of type="image/heif"/>
+    <magic>
+      <match type="string" value="ftypjxss" offset="4"/>
+    </magic>
+    <glob pattern="*.jxss"/>
+  </mime-type>
   <mime-type type="image/ief">
     <comment>IEF image</comment>
     <glob pattern="*.ief"/>

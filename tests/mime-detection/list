@@ -34,6 +34,10 @@ example.heic image/heif
 example.heif image/heif
 # Converted from img_5304.jpg with GIMP 2.10.18
 img_5304.hif image/heif
+# Synthetic JPEG XS HEIF file-type boxes, see ../fixture-generation/jpeg-xs.md
+registered-header.jxsi image/jxsi
+registered-header.jxss image/jxss
+registered-not-jxs-heif.bin image/heif x
 test.ico image/vnd.microsoft.icon
 # From https://bugs.freedesktop.org/show_bug.cgi?id=20070#c3
 test.ilbm image/x-ilbm
