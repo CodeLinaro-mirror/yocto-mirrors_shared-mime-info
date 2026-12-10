@@ -1620,6 +1620,11 @@ common-lisp.lisp text/x-common-lisp oxo
 common-lisp.ros text/x-common-lisp oxo
 
 # Source version control / SCM / Source Control Management
+# Synthetic files in Git's configuration syntax; see https://git-scm.com/docs/git-config
+# and https://git-scm.com/docs/gitmodules. Git uses the repository-root .gitmodules,
+# not this fixture in the test directory.
+.gitconfig text/x-gitconfig ox
+.gitmodules text/x-gitconfig ox
 git-bundle-v2.bundle application/x-git-bundle
 git-bundle-v3.bundle application/x-git-bundle
 # Synthetic Git fixtures; see https://git-scm.com/docs/gitignore and https://git-scm.com/docs/gitattributes

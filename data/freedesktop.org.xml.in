@@ -9717,6 +9717,11 @@ command to generate the output files.
     </magic>
     <glob pattern="*.lua"/>
   </mime-type>
+  <mime-type type="text/x-gitconfig">
+    <comment>Git configuration</comment>
+    <glob pattern=".gitconfig" case-sensitive="true"/>
+    <glob pattern=".gitmodules" case-sensitive="true"/>
+  </mime-type>
   <mime-type type="application/x-git-bundle">
     <comment>Git bundle</comment>
     <generic-icon name="package-x-generic"/>
