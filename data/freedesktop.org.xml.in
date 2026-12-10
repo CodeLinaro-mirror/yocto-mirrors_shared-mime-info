@@ -9181,6 +9181,25 @@ command to generate the output files.
     <glob pattern="*.html" weight="80"/>
     <glob pattern="*.htm" weight="80"/>
   </mime-type>
+  <mime-type type="text/x-server-parsed-html">
+    <comment>HTML document with server-side includes</comment>
+    <acronym>HTML</acronym>
+    <expanded-acronym>HyperText Markup Language</expanded-acronym>
+    <sub-class-of type="text/html"/>
+    <generic-icon name="text-html"/>
+    <magic priority="60">
+      <match type="string" value="&lt;!--#config " offset="0:1024"/>
+      <match type="string" value="&lt;!--#echo " offset="0:1024"/>
+      <match type="string" value="&lt;!--#exec " offset="0:1024"/>
+      <match type="string" value="&lt;!--#flastmod " offset="0:1024"/>
+      <match type="string" value="&lt;!--#fsize " offset="0:1024"/>
+      <match type="string" value="&lt;!--#if " offset="0:1024"/>
+      <match type="string" value="&lt;!--#include " offset="0:1024"/>
+      <match type="string" value="&lt;!--#set " offset="0:1024"/>
+    </magic>
+    <glob pattern="*.shtml"/>
+    <alias type="text/x-server-parsed-html3"/>
+  </mime-type>
   <mime-type type="application/hta">
     <comment>Windows HTML desktop application</comment>
     <acronym>HTML</acronym>

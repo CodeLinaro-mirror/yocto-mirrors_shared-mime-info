@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!--
+    This example was created with OpenAI Codex (GPT-6).
+    It requires mod_include with Options +Includes and AddOutputFilter INCLUDES .shtml.
+    Reference: https://httpd.apache.org/docs/2.2/mod/mod_include.html
+-->
+<html>
+    <head>
+        <title>Apache server-side includes example</title>
+    </head>
+    <body>
+        <h1>Apache server-side includes</h1>
+
+        <!--#config timefmt="%Y-%m-%d %H:%M:%S %Z" -->
+        <p>Server time: <!--#echo var="DATE_LOCAL" --></p>
+        <p>Document: <!--#echo encoding="entity" var="DOCUMENT_NAME" --></p>
+        <p>Last modified: <!--#flastmod file="test.shtml" --></p>
+
+        <!--#set var="greeting" value="Hello from Apache SSI!" -->
+        <!--#if expr="$greeting" -->
+            <p><!--#echo encoding="entity" var="greeting" --></p>
+        <!--#else -->
+            <p>No greeting has been set.</p>
+        <!--#endif -->
+    </body>
+</html>
