@@ -1203,7 +1203,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/msword">
     <comment>Word document</comment>
-    <sub-class-of type="application/x-ole-storage"/>
     <generic-icon name="x-office-document"/>
     <magic priority="60">
       <match type="string" value="\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" offset="0">
