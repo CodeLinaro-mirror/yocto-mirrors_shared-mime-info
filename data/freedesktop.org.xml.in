@@ -3523,7 +3523,6 @@ command to generate the output files.
   <mime-type type="application/x-dia-diagram">
     <comment>Dia diagram</comment>
     <generic-icon name="image-x-generic"/>
-    <sub-class-of type="application/xml"/>
     <glob pattern="*.dia"/>
     <magic>
       <match offset="5:100" type="string" value="&lt;dia:"/>

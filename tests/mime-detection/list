@@ -178,6 +178,9 @@ test.shtml text/x-server-parsed-html
 nomaximize.hta application/hta
 # Copied from http://cvs.fedoraproject.org/viewvc/comps/comps-f11.xml.in?revision=1.306
 test.xml.in application/xml x
+# Created with Dia 0.97.2
+compressed.dia application/x-dia-diagram ox
+uncompressed.dia application/x-dia-diagram
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=25581
 dia.shape application/x-dia-shape
 # Copied from https://bugzilla.gnome.org/show_bug.cgi?id=623861#c1
