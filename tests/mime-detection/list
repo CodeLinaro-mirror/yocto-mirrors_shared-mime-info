@@ -437,6 +437,12 @@ subtitle-microdvd.sub text/x-microdvd
 subtitle-mpl2.mpl text/x-mpl2
 # Copied from http://www1.mplayerhq.hu/MPlayer/samples/sub/manyfmts/FOVH%20MoviePlayer.sub
 subtitle-mpsub.sub text/x-mpsub x
+# Synthetic MPlayer headers and unrelated assignments
+mpsub-time text/x-mpsub x
+mpsub-fps text/x-mpsub x
+mpsub-integer text/x-mpsub x
+mpsub-variable text/plain x
+mpsub-long text/plain x
 # Copied from http://en.wikipedia.org/wiki/SubStation_Alpha
 subtitle.ssa text/x-ssa
 # Copied from http://wiki.videolan.org/SubViewer

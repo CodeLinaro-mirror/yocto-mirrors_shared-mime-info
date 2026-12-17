@@ -6056,8 +6056,21 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-mpsub">
     <comment>MPlayer subtitles</comment>
-    <magic priority="40">
-      <match type="string" value="FORMAT=" offset="0:256"/>
+    <!-- A first-line FORMAT header must outrank IFF's FORM signature. -->
+    <magic priority="41">
+      <match type="string" value="FORMAT=TIME\n" offset="0"/>
+      <match type="string" value="FORMAT=TIME\r" offset="0"/>
+      <match type="string" value="\nFORMAT=TIME\n" offset="0:255"/>
+      <match type="string" value="\nFORMAT=TIME\r" offset="0:255"/>
+      <!-- Match the first frame rate digit (0-7 or 8-9), allowing MPlayer's %5.2f padding. -->
+      <match type="string" value="FORMAT=0" mask="0xfffffffffffffff8" offset="0"/>
+      <match type="string" value="FORMAT=8" mask="0xfffffffffffffffe" offset="0"/>
+      <match type="string" value="FORMAT= 0" mask="0xfffffffffffffffff8" offset="0"/>
+      <match type="string" value="FORMAT= 8" mask="0xfffffffffffffffffe" offset="0"/>
+      <match type="string" value="\nFORMAT=0" mask="0xfffffffffffffffff8" offset="0:255"/>
+      <match type="string" value="\nFORMAT=8" mask="0xfffffffffffffffffe" offset="0:255"/>
+      <match type="string" value="\nFORMAT= 0" mask="0xfffffffffffffffffff8" offset="0:255"/>
+      <match type="string" value="\nFORMAT= 8" mask="0xfffffffffffffffffffe" offset="0:255"/>
     </magic>
     <glob pattern="*.sub"/>
   </mime-type>
