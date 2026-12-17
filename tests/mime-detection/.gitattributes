@@ -1,2 +1,3 @@
-# Preserve the literal CRLF bytes in this detection fixture.
+# Preserve the literal CRLF bytes in these detection fixtures.
 josm-session-crlf binary
+flutter-metadata-crlf binary

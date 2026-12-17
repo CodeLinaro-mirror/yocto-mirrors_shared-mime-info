@@ -547,6 +547,9 @@ registry.reg text/x-ms-regedit
 registry-nt.reg text/x-ms-regedit
 # Copied from https://bugzilla.redhat.com/show_bug.cgi?id=430203#c3
 test.ext,v text/plain
+# Synthetic legacy Flutter plugin and Dart package mappings
+.flutter-plugins text/plain
+.packages text/plain
 # Feature specification in Gherkin format
 test.feature text/x-gherkin ox
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=14329
@@ -594,6 +597,9 @@ react2.tsx text/tsx ox
 # The following two copied from RFC 4627.
 json_object.json application/json ox
 json_array.json application/json ox
+# Synthetic Flutter analytics settings and plugin dependencies
+.flutter application/json ox
+.flutter-plugins-dependencies application/json ox
 # Copy of json_array.json with comments and trailing commas
 json_array.json5 application/json5 ox
 # Copied from RFC 7033
@@ -663,6 +669,13 @@ test.yaml application/yaml
 .clang-format application/yaml ox
 _clang-format application/yaml ox
 .clang-tidy application/yaml ox
+# Synthetic Dart pub lockfile
+pubspec.lock application/yaml ox
+# Synthetic Flutter project metadata (see tests/fixture-generation/flutter-metadata.md)
+.metadata application/yaml x
+flutter-metadata-crlf application/yaml x
+flutter-metadata-script text/plain x
+flutter-metadata-embedded text/plain x
 # Copied from https://toml.io/en/
 test.toml application/toml ox
 # Synthetic TOML samples

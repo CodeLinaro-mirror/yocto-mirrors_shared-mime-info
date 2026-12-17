@@ -755,6 +755,9 @@ command to generate the output files.
     <generic-icon name="text-x-generic"/>
     <magic>
       <match type="string" value="%YAML" offset="0"/>
+      <!-- Flutter project metadata: require the generated preamble and version mapping. -->
+      <match type="string" value="# This file tracks properties of this Flutter project.\n# Used by Flutter tool to assess capabilities and perform upgrades etc.\n#\n# This file should be version controlled and should not be manually edited.\n\nversion:\n  " offset="0"/>
+      <match type="string" value="# This file tracks properties of this Flutter project.\r\n# Used by Flutter tool to assess capabilities and perform upgrades etc.\r\n#\r\n# This file should be version controlled and should not be manually edited.\r\n\r\nversion:\r\n  " offset="0"/>
     </magic>
     <glob pattern="*.yaml"/>
     <glob pattern="*.yml"/>
@@ -762,6 +765,7 @@ command to generate the output files.
     <glob pattern=".clang-format" case-sensitive="true"/>
     <glob pattern="_clang-format" case-sensitive="true"/>
     <glob pattern=".clang-tidy" case-sensitive="true"/>
+    <glob pattern="pubspec.lock" case-sensitive="true"/>
     <alias type="application/x-yaml"/>
     <alias type="text/yaml"/>
     <alias type="text/x-yaml"/>
@@ -4199,6 +4203,8 @@ command to generate the output files.
     <sub-class-of type="application/json5"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.json"/>
+    <glob pattern=".flutter" case-sensitive="true"/>
+    <glob pattern=".flutter-plugins-dependencies" case-sensitive="true"/>
   </mime-type>
   <mime-type type="application/json5">
     <comment>JSON5 document</comment>
@@ -8783,6 +8789,8 @@ command to generate the output files.
     <glob pattern="*.txt"/>
     <glob pattern="*.asc"/>
     <glob pattern="*,v"/>
+    <glob pattern=".flutter-plugins" case-sensitive="true"/>
+    <glob pattern=".packages" case-sensitive="true"/>
   </mime-type>
   <mime-type type="application/rdf+xml">
     <comment>RDF file</comment>

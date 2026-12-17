@@ -1,0 +1,1 @@
+{"plugins":{"linux":[{"name":"example","path":"/opt/plugins/example/"}]},"dependencyGraph":[{"name":"example","dependencies":[]}]}
