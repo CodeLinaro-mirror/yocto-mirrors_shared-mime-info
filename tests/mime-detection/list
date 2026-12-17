@@ -1799,6 +1799,13 @@ swapfile-test application/x-linux-swap x
 shscript.sh text/x-shellscript
 bashscript.sh text/x-shellscript
 zshscript.sh text/x-shellscript
+.bashrc text/x-shellscript ox
+.bash_profile text/x-shellscript ox
+.bash_login text/x-shellscript ox
+.profile text/x-shellscript ox
+.bash_logout text/x-shellscript ox
+bash.bashrc text/x-shellscript ox
+bash.bash_logout text/x-shellscript ox
 gnu.shar application/x-shar
 netbsd.shar application/x-shar
 

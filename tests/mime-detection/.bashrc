@@ -1,0 +1,1 @@
+export PYGMENTIZE_FORMAT=terminal256

@@ -5868,6 +5868,13 @@ command to generate the output files.
       </match>
     </magic>
     <glob pattern="*.sh"/>
+    <glob pattern=".bashrc" case-sensitive="true"/>
+    <glob pattern=".bash_profile" case-sensitive="true"/>
+    <glob pattern=".bash_login" case-sensitive="true"/>
+    <glob pattern=".profile" case-sensitive="true"/>
+    <glob pattern=".bash_logout" case-sensitive="true"/>
+    <glob pattern="bash.bashrc" case-sensitive="true"/>
+    <glob pattern="bash.bash_logout" case-sensitive="true"/>
   </mime-type>
   <mime-type type="application/x-fishscript">
     <comment>Fish shell script</comment>
