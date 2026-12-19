@@ -1233,6 +1233,7 @@ IWAD.WAD application/x-doom-wad
 PWAD.WAD application/x-doom-wad
 # Synthetic archive headers, see ../fixture-generation/settlers.md
 settlers5.bba application/x-settlers-hok-game-archive x
+settlers-bad-header.bba application/octet-stream
 test.s5x application/x-settlers-hok-map ox
 settlers6.bba application/x-settlers-roae-game-archive x
 test.s6map application/x-settlers-roae-map ox
