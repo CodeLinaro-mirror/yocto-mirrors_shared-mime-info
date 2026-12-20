@@ -728,6 +728,24 @@ command to generate the output files.
     <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-generic"/>
     <glob pattern="*.toml"/>
+    <glob pattern="alire.lock" case-sensitive="true"/>
+    <glob pattern="Cargo.lock" case-sensitive="true"/>
+    <glob pattern="Cargo.toml.orig" case-sensitive="true"/>
+    <glob pattern="containers.conf" case-sensitive="true"/>
+    <glob pattern="Forc.lock" case-sensitive="true"/>
+    <glob pattern="Gopkg.lock" case-sensitive="true"/>
+    <glob pattern="mise.local.lock" case-sensitive="true"/>
+    <glob pattern="mise.lock" case-sensitive="true"/>
+    <glob pattern="Move.lock" case-sensitive="true"/>
+    <glob pattern="pdm.lock" case-sensitive="true"/>
+    <glob pattern="Pipfile" case-sensitive="true"/>
+    <glob pattern="poetry.lock" case-sensitive="true"/>
+    <glob pattern="registries.conf" case-sensitive="true"/>
+    <glob pattern="Scarb.lock" case-sensitive="true"/>
+    <glob pattern="soldeer.lock" case-sensitive="true"/>
+    <glob pattern="staticcheck.conf" case-sensitive="true"/>
+    <glob pattern="telegraf.conf" case-sensitive="true"/>
+    <glob pattern="uv.lock" case-sensitive="true"/>
   </mime-type>
   <mime-type type="application/yaml">
     <comment>YAML document</comment>

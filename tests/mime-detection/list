@@ -665,6 +665,25 @@ _clang-format application/yaml ox
 .clang-tidy application/yaml ox
 # Copied from https://toml.io/en/
 test.toml application/toml ox
+# Synthetic TOML samples
+alire.lock application/toml ox
+Cargo.lock application/toml ox
+Cargo.toml.orig application/toml ox
+containers.conf application/toml ox
+Forc.lock application/toml ox
+Gopkg.lock application/toml ox
+mise.local.lock application/toml ox
+mise.lock application/toml ox
+Move.lock application/toml ox
+pdm.lock application/toml ox
+Pipfile application/toml ox
+poetry.lock application/toml ox
+registries.conf application/toml ox
+Scarb.lock application/toml ox
+soldeer.lock application/toml ox
+staticcheck.conf application/toml ox
+telegraf.conf application/toml ox
+uv.lock application/toml ox
 # hand-made
 mysum.m text/x-matlab x
 comment-script.m text/x-matlab x
