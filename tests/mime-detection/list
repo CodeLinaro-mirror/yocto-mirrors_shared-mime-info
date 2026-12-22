@@ -1902,6 +1902,8 @@ empty.parquet application/vnd.apache.parquet
 registered-table.arrow application/vnd.apache.arrow.file
 registered-table.arrows application/vnd.apache.arrow.stream ox
 registered-arrow-prefix.bin application/octet-stream
+# Created with `echo 1234 | python -m ubjson fromjson - > 1234.ubj`
+1234.ubj application/ubjson ox
 
 1EO8.pdb chemical/x-pdb
 

@@ -11566,6 +11566,12 @@ command to generate the output files.
       <match type="string" value="\xD9\xD9\xF7\x84\xD9\x01\x14\x58\x42" offset="0"/>
     </magic>
   </mime-type>
+  <mime-type type="application/ubjson">
+    <comment>UBJSON document</comment>
+    <acronym>UBJSON</acronym>
+    <expanded-acronym>Universal Binary JavaScript Object Notation</expanded-acronym>
+    <glob pattern="*.ubj"/>
+  </mime-type>
   <mime-type type="application/vnd.gerber">
     <comment>Gerber file</comment>
     <sub-class-of type="text/plain"/>
