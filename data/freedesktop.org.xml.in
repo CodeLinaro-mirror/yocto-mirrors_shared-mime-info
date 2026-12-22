@@ -5674,6 +5674,40 @@ command to generate the output files.
     <glob pattern="*.pyc"/>
     <glob pattern="*.pyo"/>
   </mime-type>
+  <mime-type type="application/x-python-pickle">
+    <comment>Python pickle</comment>
+    <magic>
+      <!-- Protocols 2 and 3: GLOBAL, MARK or a dict/list memoized at index zero. -->
+      <match type="big16" value="0x8002" mask="0xfffe" offset="0">
+        <match type="string" value="c" offset="2"/>
+        <match type="string" value="(" offset="2"/>
+        <match type="string" value="}q\0" offset="2"/>
+        <match type="string" value="]q\0" offset="2"/>
+      </match>
+      <!-- Protocols 4 and 5: FRAME with a little-endian length below 4 GiB. -->
+      <match type="big16" value="0x8004" mask="0xfffe" offset="0">
+        <match type="byte" value="0x95" offset="2">
+          <match type="big32" value="0" offset="7"/>
+        </match>
+      </match>
+    </magic>
+    <!-- *.pkl is also used by the Pkl configuration language. -->
+    <glob pattern="*.pickle"/>
+  </mime-type>
+  <mime-type type="application/x-pytorch-legacy">
+    <comment>Legacy PyTorch serialized data</comment>
+    <!-- Prefer the complete header over generic pickle framing. -->
+    <magic priority="51">
+      <!-- torch.serialization._legacy_save writes MAGIC_NUMBER and version 1001
+           as two consecutive pickles (protocols 0 through 5, respectively). -->
+      <match type="string" offset="0" value="L119547037146038801333356L\n.I1001\n."/>
+      <match type="string" offset="0" value="L119547037146038801333356L\n.M\xe9\x03."/>
+      <match type="string" offset="0" value="\x80\x02\x8a\x0a\x6c\xfc\x9c\x46\xf9\x20\x6a\xa8\x50\x19.\x80\x02M\xe9\x03."/>
+      <match type="string" offset="0" value="\x80\x03\x8a\x0a\x6c\xfc\x9c\x46\xf9\x20\x6a\xa8\x50\x19.\x80\x03M\xe9\x03."/>
+      <match type="string" offset="0" value="\x80\x04\x95\x0d\x00\x00\x00\x00\x00\x00\x00\x8a\x0a\x6c\xfc\x9c\x46\xf9\x20\x6a\xa8\x50\x19.\x80\x04\x95\x04\x00\x00\x00\x00\x00\x00\x00M\xe9\x03."/>
+      <match type="string" offset="0" value="\x80\x05\x95\x0d\x00\x00\x00\x00\x00\x00\x00\x8a\x0a\x6c\xfc\x9c\x46\xf9\x20\x6a\xa8\x50\x19.\x80\x05\x95\x04\x00\x00\x00\x00\x00\x00\x00M\xe9\x03."/>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-qtiplot">
     <comment>QtiPlot document</comment>
     <sub-class-of type="text/plain"/>
