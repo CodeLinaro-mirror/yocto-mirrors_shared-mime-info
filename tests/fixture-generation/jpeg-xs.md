@@ -27,10 +27,11 @@ PY
 - [IANA: image/jxsc](https://www.iana.org/assignments/media-types/image/jxsc)
 - [FFmpeg image extensions](https://github.com/FFmpeg/FFmpeg/blob/master/libavformat/img2.c)
 
-Both JPEG XS representations can use `.jxs`. Leaving that suffix unmapped
-lets content identify both and prevents unrelated files from being classified
-as JPEG XS. The suffix alone does not identify either type; `.jxsc` still
-identifies the raw codestream by name.
+Both JPEG XS representations share the `.jxs` glob. In xdgmime, name-only
+lookup returns `image/jxs`, but codestream magic selects `image/jxsc` when
+the contents are available. The `.jxsc` suffix identifies a codestream by
+name alone. For the unrelated JPEG and text controls, data alone identifies
+the original type, while combined lookup falls back to `image/jxs`.
 
 To reproduce the same-suffix controls in a scratch directory, set
 `MIME_DETECTION_DIR` to the absolute path to `tests/mime-detection`:

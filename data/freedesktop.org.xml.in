@@ -7266,7 +7266,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="image/jxsi">
     <comment>JPEG XS image encapsulated in HEIF</comment>
-    <sub-class-of type="image/heif"/>
     <magic>
       <match type="string" value="ftypjxsi" offset="4"/>
     </magic>
@@ -7274,7 +7273,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="image/jxss">
     <comment>JPEG XS image sequence encapsulated in HEIF</comment>
-    <sub-class-of type="image/heif"/>
     <magic>
       <match type="string" value="ftypjxss" offset="4"/>
     </magic>
@@ -7355,6 +7353,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="image/jph">
     <comment>High-Throughput JPEG 2000 image</comment>
+    <sub-class-of type="image/jp2"/>
     <magic>
       <match type="string" value="\x00\x00\x00\x0cjP  \x0d\x0a\x87\x0a" offset="0">
         <match type="string" value="ftypjph " offset="16"/>
@@ -7397,6 +7396,7 @@ command to generate the output files.
     <magic>
       <match type="string" value="\x00\x00\x00\x0cJXS \x0d\x0a\x87\x0a" offset="0"/>
     </magic>
+    <glob pattern="*.jxs"/>
   </mime-type>
   <mime-type type="image/jxsc">
     <comment>JPEG XS codestream</comment>
@@ -7404,6 +7404,7 @@ command to generate the output files.
       <match type="big32" value="0xff10ff50" offset="0"/>
     </magic>
     <glob pattern="*.jxsc"/>
+    <glob pattern="*.jxs"/>
   </mime-type>
   <mime-type type="image/jxl">
     <comment>JPEG XL image</comment>
