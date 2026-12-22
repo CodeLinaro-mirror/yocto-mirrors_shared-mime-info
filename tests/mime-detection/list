@@ -1249,6 +1249,8 @@ gamecube.rvz application/x-gamecube-rom x
 gamecube.wia application/x-gamecube-rom x
 # Castlevania: The Adventure Rebirth truncated to 1Ko
 wii.wad application/x-wii-wad x
+# Copied from https://github.com/hohav/peppi/blob/v2.1.2/benches/data/short_game_tbh10.slp and truncated to 1 KiB
+short_game_tbh10.slp application/x-slippi
 # Mariobros from Atari 7800 truncated to 1Ko
 atari-7800-test.A78 application/x-atari-7800-rom
 # Samurai Shodown truncated to 1Ko
