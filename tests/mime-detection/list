@@ -989,6 +989,8 @@ StaticLib1.lib application/x-archive
 foo-0.1-1.fc18.src.rpm application/x-source-rpm ox
 # Created using sharutils 4.11.1
 test.uue text/x-uuencode
+# Copied from 0.90-happyvalley.iso in https://archive.org/download/revista-do-linux-16-cdrom/Revista_do_Linux-16.iso
+adduser.slp application/x-slp xx
 # From http://cdn.debian.net/debian/pool/main/d/debian-goodies/
 debian-goodies_0.63_all.deb application/vnd.debian.binary-package
 # See tests/fixture-generation/inary.md
