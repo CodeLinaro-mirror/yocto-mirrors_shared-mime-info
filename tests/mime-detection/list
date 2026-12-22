@@ -1512,6 +1512,10 @@ test.cmake text/x-cmake ox
 meson.build text/x-meson ox
 meson_options.txt text/x-meson ox
 meson.options text/x-meson ox
+# Excerpt from https://github.com/viva64/pvs-studio-cmake-examples/blob/24984ee3908e476f276ee8356e7d008613648641/modern-cpp-starter/pvs-studio.pvsconfig
+test.pvsconfig text/x-pvs-studio-config ox
+# Excerpt from https://github.com/flipperdevices/flipperzero-firmware/blob/5dc7187085b65bbe8c5f86d5e1232f2932b97f40/.pvsconfig
+.pvsconfig text/x-pvs-studio-config ox
 bluerect.mdi image/vnd.ms-modi
 # FictionBook eBook files
 Stallman_Richard_-_The_GNU_Manifesto.fb2 application/x-fictionbook+xml

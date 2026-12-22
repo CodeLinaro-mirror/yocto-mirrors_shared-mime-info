@@ -9599,6 +9599,12 @@ command to generate the output files.
     <glob pattern="meson.options"/>
     <glob pattern="meson_options.txt"/>
   </mime-type>
+  <mime-type type="text/x-pvs-studio-config">
+    <comment>PVS-Studio diagnostic configuration</comment>
+    <!-- Needed for Qt <= 6.12.1, where *.pvsconfig doesn't match .pvsconfig (QTBUG-94999) -->
+    <glob pattern=".pvsconfig"/>
+    <glob pattern="*.pvsconfig"/>
+  </mime-type>
   <mime-type type="text/x-modelica">
     <comment>Modelica model</comment>
     <magic priority="10">
