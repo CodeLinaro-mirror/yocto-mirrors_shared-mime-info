@@ -1,0 +1,6 @@
+range:1.16.100-alpha+beta:
+object
+{
+    float "min" : opt
+    float "max" : opt
+}

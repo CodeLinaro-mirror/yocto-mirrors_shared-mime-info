@@ -1938,6 +1938,24 @@ tiledsample/tiled_sample.tsx application/x-tiled-tsx x
 # Modrinth Modpack
 test.mrpack application/x-modrinth-modpack+zip ox
 
+# Minecraft
+test.mcfunction text/mcfunction ox
+test.snbt text/snbt ox
+test.mcschema text/mcschema ox
+# Synthetic regions and unrelated files: see ../fixture-generation/minecraft.md
+r.0.1.mcr application/x-minecraft-region ox
+r.-12.0.mcr application/x-minecraft-region ox
+r.0.-12.mcr application/x-minecraft-region ox
+r.-12.-34.mcr application/x-minecraft-region ox
+r.0.1.mca application/x-minecraft-anvil-region ox
+r.-12.0.mca application/x-minecraft-anvil-region ox
+r.0.-12.mca application/x-minecraft-anvil-region ox
+r.-12.-34.mca application/x-minecraft-anvil-region ox
+r.-x.0.mcr text/plain x
+r.-.-.mca application/octet-stream
+macro.mcr text/plain x
+audio.mca application/octet-stream
+
 # ERIS link file
 # https://eris.codeberg.page/eer/linkfile.xml
 test.eris application/x-eris-link+cbor

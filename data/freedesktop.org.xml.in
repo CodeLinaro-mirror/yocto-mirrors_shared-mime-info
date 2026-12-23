@@ -11542,6 +11542,36 @@ command to generate the output files.
     <generic-icon name="package-x-generic"/>
     <glob pattern="*.mrpack"/>
   </mime-type>
+  <mime-type type="text/mcfunction">
+    <comment>Minecraft function</comment>
+    <glob pattern="*.mcfunction"/>
+  </mime-type>
+  <mime-type type="text/snbt">
+    <comment>Minecraft SNBT</comment>
+    <acronym>SNBT</acronym>
+    <expanded-acronym>Stringified Named Binary Tag</expanded-acronym>
+    <glob pattern="*.snbt"/>
+  </mime-type>
+  <mime-type type="text/mcschema">
+    <comment>Minecraft add-on schema</comment>
+    <glob pattern="*.mcschema"/>
+  </mime-type>
+  <!-- Region files use r.x.z names. Bare extensions also cover macros and audio.
+       Require a digit after each optional minus; globs cannot restrict the rest to digits. -->
+  <mime-type type="application/x-minecraft-region">
+    <comment>Minecraft Region chunk data</comment>
+    <glob pattern="r.[0-9]*.[0-9]*.mcr"/>
+    <glob pattern="r.-[0-9]*.[0-9]*.mcr"/>
+    <glob pattern="r.[0-9]*.-[0-9]*.mcr"/>
+    <glob pattern="r.-[0-9]*.-[0-9]*.mcr"/>
+  </mime-type>
+  <mime-type type="application/x-minecraft-anvil-region">
+    <comment>Minecraft Anvil chunk data</comment>
+    <glob pattern="r.[0-9]*.[0-9]*.mca"/>
+    <glob pattern="r.-[0-9]*.[0-9]*.mca"/>
+    <glob pattern="r.[0-9]*.-[0-9]*.mca"/>
+    <glob pattern="r.-[0-9]*.-[0-9]*.mca"/>
+  </mime-type>
   <mime-type type="application/x-qbrew">
     <comment>QBrew beer recipes</comment>
     <sub-class-of type="application/xml"/>

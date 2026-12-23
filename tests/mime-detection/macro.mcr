@@ -1,0 +1,1 @@
+macroScript Demo (print "Hello")
